@@ -1,4 +1,4 @@
-# MANSOOR0X PS4 Launcher · Firmware 14.05
+# e-tech PS4 Launcher · Firmware 14.05
 
 ## Payload selector
 The launcher UI offers GoldHEN and nexHEN. Select one before pressing Start. The existing exploit flow is retained and its payload fetch reads the selected local binary:
